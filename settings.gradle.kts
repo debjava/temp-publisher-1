@@ -1,0 +1,1 @@
+rootProject.name = "temp-publisher-1"
